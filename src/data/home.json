@@ -1,0 +1,210 @@
+{
+ "banners": [
+  "/sites/buffdream/a31c6731-banner-1-4838j41.jpg",
+  "/sites/buffdream/951525a0-banner-2-4839j41.jpg",
+  "/sites/buffdream/bb0cc748-banner-3-4959j41.jpg"
+ ],
+ "benefits": [
+  {
+   "title": "Miễn phí vận chuyển",
+   "desc": "Áp dụng khu vực nội thành."
+  },
+  {
+   "title": "Chăm sóc khách hàng 24/7",
+   "desc": "Luôn sẵn sàng lắng nghe và hỗ trợ bạn."
+  },
+  {
+   "title": "100% hàng chính hãng",
+   "desc": "Đảm bảo hàng chính hãng"
+  }
+ ],
+ "productSections": [
+  {
+   "title": "Sản phẩm nổi bật",
+   "href": "/san-pham.html",
+   "items": [
+    {
+     "title": "Vỏ gối tencel cao cấp Goodnight Airsilk",
+     "href": "/vo-goi-tencel-cao-cap-goodnight-airsilk-508.html",
+     "image": "/sites/buffdream/5cc290b8-vo-goi-tencel-cao-cap-goodnight-airsilk-5084j41x4.jpg",
+     "price": 120000,
+     "oldPrice": null,
+     "badge": "-39%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun Amando Wellness Tencel Luxe Họa Tiết 4CT - Tencel 60S tinh tế",
+     "href": "/bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-507.html",
+     "image": "/sites/buffdream/6ba215db-bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-5076j41x4.jpg",
+     "price": 1695000,
+     "oldPrice": null,
+     "badge": "-5%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun chần + chăn chần 5 món Amando Wellness Tencel Luxe, mềm mại, mịn mướt, thoáng mát vượt trội",
+     "href": "/bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-506.html",
+     "image": "/sites/buffdream/a4b7e98a-bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-5022j41x4.jpg",
+     "price": 5687650,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm lò xo Spring Air Back Supporter Firm hỗ trợ nâng đỡ dày 25cm",
+     "href": "/nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-502.html",
+     "image": "/sites/buffdream/38b2dae1-nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-4913j41x4.jpg",
+     "price": 12550000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "(Quà 8 món) Nệm cao su thiên nhiên Gummi Classic thế hệ mới dày 5/10/15cm",
+     "href": "/qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-500.html",
+     "image": "/sites/buffdream/249e3882-qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-4891j41x4.jpg",
+     "price": 7112000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm bông ép Wonjun Pure Carbon kháng khuẩn ưu việt dày 10cm gấp 2",
+     "href": "/nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-499.html",
+     "image": "/sites/buffdream/94f2e64b-nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-4878j41x4.jpg",
+     "price": 4399000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "title": "Nệm cao cấp",
+   "href": "/nem-1187p.html",
+   "items": [
+    {
+     "title": "Nệm lò xo Spring Air Back Supporter Firm hỗ trợ nâng đỡ dày 25cm",
+     "href": "/nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-502.html",
+     "image": "/sites/buffdream/38b2dae1-nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-4913j41x4.jpg",
+     "price": 12550000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "(Quà 8 món) Nệm cao su thiên nhiên Gummi Classic thế hệ mới dày 5/10/15cm",
+     "href": "/qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-500.html",
+     "image": "/sites/buffdream/249e3882-qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-4891j41x4.jpg",
+     "price": 7112000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm bông ép Wonjun Pure Carbon kháng khuẩn ưu việt dày 10cm gấp 2",
+     "href": "/nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-499.html",
+     "image": "/sites/buffdream/94f2e64b-nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-4878j41x4.jpg",
+     "price": 4399000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "title": "Chăn, ga, gối cao cấp",
+   "href": "/chan-ga-1188p.html",
+   "items": [
+    {
+     "title": "Vỏ chăn Amando Wellness",
+     "href": "/vo-chan-amando-wellness-513.html",
+     "image": "/sites/buffdream/d5be3b97-vo-chan-amando-wellness-5147j41x4.jpg",
+     "price": 568400,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Vỏ gối tencel cao cấp Goodnight Airsilk",
+     "href": "/vo-goi-tencel-cao-cap-goodnight-airsilk-508.html",
+     "image": "/sites/buffdream/5cc290b8-vo-goi-tencel-cao-cap-goodnight-airsilk-5084j41x4.jpg",
+     "price": 120000,
+     "oldPrice": null,
+     "badge": "-39%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun Amando Wellness Tencel Luxe Họa Tiết 4CT - Tencel 60S tinh tế",
+     "href": "/bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-507.html",
+     "image": "/sites/buffdream/6ba215db-bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-5076j41x4.jpg",
+     "price": 1695000,
+     "oldPrice": null,
+     "badge": "-5%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun chần + chăn chần 5 món Amando Wellness Tencel Luxe, mềm mại, mịn mướt, thoáng mát vượt trội",
+     "href": "/bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-506.html",
+     "image": "/sites/buffdream/a4b7e98a-bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-5022j41x4.jpg",
+     "price": 5687650,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "title": "Phụ kiện",
+   "href": "/phu-kien-1189p.html",
+   "items": [
+    {
+     "title": "Máy xông tinh dầu Sasana OD-72",
+     "href": "/may-xong-tinh-dau-sasana-od-72-514.html",
+     "image": "/sites/buffdream/11b88d2c-may-xong-tinh-dau-sasana-od-72-5152j41x4.jpg",
+     "price": 1333600,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy lọc không khí thông minh Xiaomi 4 Compact EU BHR5860EU",
+     "href": "/may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-512.html",
+     "image": "/sites/buffdream/0ccba8d5-may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-5139j41x4.jpg",
+     "price": 2239000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  }
+ ],
+ "ads": [
+  {
+   "image": "/sites/buffdream/951525a0-banner-2-4839j41.jpg",
+   "href": null
+  },
+  {
+   "image": "/sites/buffdream/a31c6731-banner-1-4838j41.jpg",
+   "href": null
+  },
+  {
+   "image": "/sites/buffdream/bb0cc748-banner-3-4959j41.jpg",
+   "href": null
+  }
+ ],
+ "partnersTitle": "Thương hiệu hàng đầu",
+ "partners": [
+  "/sites/buffdream/4651a517-logo-02-4958j41.jpg",
+  "/sites/buffdream/a3303599-logo-01-4957j41.jpg",
+  "/sites/buffdream/803ad6dc-logo-08-4956j41.jpg",
+  "/sites/buffdream/597b4714-logo-04-4955j41.jpg",
+  "/sites/buffdream/25e2f707-logo-05-4953j41.jpg",
+  "/sites/buffdream/87c3991f-logo-06-4952j41.jpg",
+  "/sites/buffdream/0a19bcf0-logo-07-4951j41.jpg",
+  "/sites/buffdream/15a2d5cc-logo-09-4950j41.jpg",
+  "/sites/buffdream/474ec004-logo-10-4949j41.jpg",
+  "/sites/buffdream/7bb44c23-logo-11-4948j41.jpg",
+  "/sites/buffdream/7cf4db0d-logo-12-4947j41.jpg"
+ ]
+}
