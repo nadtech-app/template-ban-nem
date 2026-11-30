@@ -1,0 +1,826 @@
+{
+ "filters": {
+  "categories": [
+   {
+    "label": "Nệm",
+    "href": "/nem-1187p.html"
+   },
+   {
+    "label": "Chăn ga",
+    "href": "/chan-ga-1188p.html"
+   },
+   {
+    "label": "Phụ kiện",
+    "href": "/phu-kien-1189p.html"
+   },
+   {
+    "label": "Nội thất",
+    "href": "/noi-that-1190p.html"
+   }
+  ],
+  "prices": [
+   {
+    "label": "Tất cả",
+    "from": 0,
+    "to": 0
+   },
+   {
+    "label": "Dưới 2 triệu",
+    "from": 0,
+    "to": 2000000
+   },
+   {
+    "label": "Từ 2 triệu - 5 triệu",
+    "from": 2000000,
+    "to": 5000000
+   },
+   {
+    "label": "Từ 5 triệu - 10 triệu",
+    "from": 5000000,
+    "to": 10000000
+   },
+   {
+    "label": "Từ 10 triệu - 20 triệu",
+    "from": 10000000,
+    "to": 20000000
+   },
+   {
+    "label": "Từ 20 triệu - 50 triệu",
+    "from": 20000000,
+    "to": 50000000
+   },
+   {
+    "label": "Trên 50 triệu",
+    "from": 50000000,
+    "to": 0
+   }
+  ],
+  "sorts": [
+   "Mới nhất",
+   "Giá: Tăng dần",
+   "Giá: Giảm dần",
+   "Tên sản phẩm: A đến Z",
+   "Tên sản phẩm: Z đến A"
+  ]
+ },
+ "list": [
+  {
+   "slug": "bao-ve-goi-1206p.html",
+   "title": "Bảo vệ gối",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Bảo vệ gối",
+     "href": "/bao-ve-goi-1206p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "bo-chan-ga-chun-1196p.html",
+   "title": "Bộ chăn ga chun",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Bộ chăn ga chun",
+     "href": "/bo-chan-ga-chun-1196p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "bo-ga-chun-1195p.html",
+   "title": "Bộ ga chun",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Bộ ga chun",
+     "href": "/bo-ga-chun-1195p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Bộ ga chun Amando Wellness Tencel Luxe Họa Tiết 4CT - Tencel 60S tinh tế",
+     "href": "/bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-507.html",
+     "image": "/sites/buffdream/6ba215db-bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-5076j41x4.jpg",
+     "price": 1695000,
+     "oldPrice": null,
+     "badge": "-5%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun chần + chăn chần 5 món Amando Wellness Tencel Luxe, mềm mại, mịn mướt, thoáng mát vượt trội",
+     "href": "/bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-506.html",
+     "image": "/sites/buffdream/a4b7e98a-bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-5022j41x4.jpg",
+     "price": 5687650,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "bo-ga-phu-1201p.html",
+   "title": "Bộ ga phủ",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Bộ ga phủ",
+     "href": "/bo-ga-phu-1201p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "chan-ga-1188p.html",
+   "title": "Chăn ga",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Vỏ chăn Amando Wellness",
+     "href": "/vo-chan-amando-wellness-513.html",
+     "image": "/sites/buffdream/d5be3b97-vo-chan-amando-wellness-5147j41x4.jpg",
+     "price": 568400,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Vỏ gối tencel cao cấp Goodnight Airsilk",
+     "href": "/vo-goi-tencel-cao-cap-goodnight-airsilk-508.html",
+     "image": "/sites/buffdream/5cc290b8-vo-goi-tencel-cao-cap-goodnight-airsilk-5084j41x4.jpg",
+     "price": 120000,
+     "oldPrice": null,
+     "badge": "-39%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun Amando Wellness Tencel Luxe Họa Tiết 4CT - Tencel 60S tinh tế",
+     "href": "/bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-507.html",
+     "image": "/sites/buffdream/6ba215db-bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-5076j41x4.jpg",
+     "price": 1695000,
+     "oldPrice": null,
+     "badge": "-5%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun chần + chăn chần 5 món Amando Wellness Tencel Luxe, mềm mại, mịn mướt, thoáng mát vượt trội",
+     "href": "/bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-506.html",
+     "image": "/sites/buffdream/a4b7e98a-bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-5022j41x4.jpg",
+     "price": 5687650,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "chan-men-1197p.html",
+   "title": "Chăn mền",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Chăn mền",
+     "href": "/chan-men-1197p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "chieu-dieu-hoa-1205p.html",
+   "title": "Chiếu điều hòa",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Chiếu điều hòa",
+     "href": "/chieu-dieu-hoa-1205p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "chuom-thao-duoc-1204p.html",
+   "title": "Chườm thảo dược",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Chườm thảo dược",
+     "href": "/chuom-thao-duoc-1204p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "ga-giuong-1198p.html",
+   "title": "Ga giường",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Ga giường",
+     "href": "/ga-giuong-1198p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "ghe-masage-1211p.html",
+   "title": "Ghế masage",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nội thất",
+     "href": "/noi-that-1190p.html"
+    },
+    {
+     "label": "Ghế masage",
+     "href": "/ghe-masage-1211p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Ghế massage Delight-X Ogawa OGVN-5574",
+     "href": "/ghe-massage-delight-x-ogawa-ogvn-5574-505.html",
+     "image": "/sites/buffdream/7e7897b4-ghe-massage-delight-x-ogawa-ogvn-5574-4979j41x4.jpg",
+     "price": 29000000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "giuong-1210p.html",
+   "title": "Giường",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nội thất",
+     "href": "/noi-that-1190p.html"
+    },
+    {
+     "label": "Giường",
+     "href": "/giuong-1210p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "may-xong-tinh-dau-1209p.html",
+   "title": "Máy xông tinh dầu",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Máy xông tinh dầu",
+     "href": "/may-xong-tinh-dau-1209p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy xông tinh dầu Sasana OD-72",
+     "href": "/may-xong-tinh-dau-sasana-od-72-514.html",
+     "image": "/sites/buffdream/11b88d2c-may-xong-tinh-dau-sasana-od-72-5152j41x4.jpg",
+     "price": 1333600,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    }
+   ]
+  },
+  {
+   "slug": "nem-1187p.html",
+   "title": "Nệm",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nệm",
+     "href": "/nem-1187p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Nệm lò xo Spring Air Back Supporter Firm hỗ trợ nâng đỡ dày 25cm",
+     "href": "/nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-502.html",
+     "image": "/sites/buffdream/38b2dae1-nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-4913j41x4.jpg",
+     "price": 12550000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "(Quà 8 món) Nệm cao su thiên nhiên Gummi Classic thế hệ mới dày 5/10/15cm",
+     "href": "/qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-500.html",
+     "image": "/sites/buffdream/249e3882-qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-4891j41x4.jpg",
+     "price": 7112000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm bông ép Wonjun Pure Carbon kháng khuẩn ưu việt dày 10cm gấp 2",
+     "href": "/nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-499.html",
+     "image": "/sites/buffdream/94f2e64b-nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-4878j41x4.jpg",
+     "price": 4399000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "nem-bong-ep-1191p.html",
+   "title": "Nệm bông ép",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nệm",
+     "href": "/nem-1187p.html"
+    },
+    {
+     "label": "Nệm bông ép",
+     "href": "/nem-bong-ep-1191p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Nệm bông ép Wonjun Pure Carbon kháng khuẩn ưu việt dày 10cm gấp 2",
+     "href": "/nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-499.html",
+     "image": "/sites/buffdream/94f2e64b-nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-4878j41x4.jpg",
+     "price": 4399000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "nem-cao-su-non-1192p.html",
+   "title": "Nệm cao su non",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nệm",
+     "href": "/nem-1187p.html"
+    },
+    {
+     "label": "Nệm cao su non",
+     "href": "/nem-cao-su-non-1192p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "(Quà 8 món) Nệm cao su thiên nhiên Gummi Classic thế hệ mới dày 5/10/15cm",
+     "href": "/qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-500.html",
+     "image": "/sites/buffdream/249e3882-qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-4891j41x4.jpg",
+     "price": 7112000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "nem-foam-1193p.html",
+   "title": "Nệm foam",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nệm",
+     "href": "/nem-1187p.html"
+    },
+    {
+     "label": "Nệm foam",
+     "href": "/nem-foam-1193p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "nem-lo-xo-1194p.html",
+   "title": "Nệm lò xo",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nệm",
+     "href": "/nem-1187p.html"
+    },
+    {
+     "label": "Nệm lò xo",
+     "href": "/nem-lo-xo-1194p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Nệm lò xo Spring Air Back Supporter Firm hỗ trợ nâng đỡ dày 25cm",
+     "href": "/nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-502.html",
+     "image": "/sites/buffdream/38b2dae1-nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-4913j41x4.jpg",
+     "price": 12550000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "noi-that-1190p.html",
+   "title": "Nội thất",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Nội thất",
+     "href": "/noi-that-1190p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Ghế massage Delight-X Ogawa OGVN-5574",
+     "href": "/ghe-massage-delight-x-ogawa-ogvn-5574-505.html",
+     "image": "/sites/buffdream/7e7897b4-ghe-massage-delight-x-ogawa-ogvn-5574-4979j41x4.jpg",
+     "price": 29000000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "phu-kien-1189p.html",
+   "title": "Phụ kiện",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy xông tinh dầu Sasana OD-72",
+     "href": "/may-xong-tinh-dau-sasana-od-72-514.html",
+     "image": "/sites/buffdream/11b88d2c-may-xong-tinh-dau-sasana-od-72-5152j41x4.jpg",
+     "price": 1333600,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy lọc không khí thông minh Xiaomi 4 Compact EU BHR5860EU",
+     "href": "/may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-512.html",
+     "image": "/sites/buffdream/0ccba8d5-may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-5139j41x4.jpg",
+     "price": 2239000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "san-pham.html",
+   "title": "Sản phẩm",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Sản phẩm",
+     "href": "/san-pham.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy xông tinh dầu Sasana OD-72",
+     "href": "/may-xong-tinh-dau-sasana-od-72-514.html",
+     "image": "/sites/buffdream/11b88d2c-may-xong-tinh-dau-sasana-od-72-5152j41x4.jpg",
+     "price": 1333600,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Vỏ chăn Amando Wellness",
+     "href": "/vo-chan-amando-wellness-513.html",
+     "image": "/sites/buffdream/d5be3b97-vo-chan-amando-wellness-5147j41x4.jpg",
+     "price": 568400,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy lọc không khí thông minh Xiaomi 4 Compact EU BHR5860EU",
+     "href": "/may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-512.html",
+     "image": "/sites/buffdream/0ccba8d5-may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-5139j41x4.jpg",
+     "price": 2239000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Vỏ gối tencel cao cấp Goodnight Airsilk",
+     "href": "/vo-goi-tencel-cao-cap-goodnight-airsilk-508.html",
+     "image": "/sites/buffdream/5cc290b8-vo-goi-tencel-cao-cap-goodnight-airsilk-5084j41x4.jpg",
+     "price": 120000,
+     "oldPrice": null,
+     "badge": "-39%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun Amando Wellness Tencel Luxe Họa Tiết 4CT - Tencel 60S tinh tế",
+     "href": "/bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-507.html",
+     "image": "/sites/buffdream/6ba215db-bo-ga-chun-amando-wellness-tencel-luxe-hoa-tiet-4ct-tencel-60s-tinh-te-5076j41x4.jpg",
+     "price": 1695000,
+     "oldPrice": null,
+     "badge": "-5%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Bộ ga chun chần + chăn chần 5 món Amando Wellness Tencel Luxe, mềm mại, mịn mướt, thoáng mát vượt trội",
+     "href": "/bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-506.html",
+     "image": "/sites/buffdream/a4b7e98a-bo-ga-chun-chan-chan-chan-5-mon-amando-wellness-tencel-luxe-mem-mai-min-muot-thoang-mat-vuot-troi-5022j41x4.jpg",
+     "price": 5687650,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Ghế massage Delight-X Ogawa OGVN-5574",
+     "href": "/ghe-massage-delight-x-ogawa-ogvn-5574-505.html",
+     "image": "/sites/buffdream/7e7897b4-ghe-massage-delight-x-ogawa-ogvn-5574-4979j41x4.jpg",
+     "price": 29000000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm lò xo Spring Air Back Supporter Firm hỗ trợ nâng đỡ dày 25cm",
+     "href": "/nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-502.html",
+     "image": "/sites/buffdream/38b2dae1-nem-lo-xo-spring-air-back-supporter-firm-ho-tro-nang-do-day-25cm-4913j41x4.jpg",
+     "price": 12550000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "(Quà 8 món) Nệm cao su thiên nhiên Gummi Classic thế hệ mới dày 5/10/15cm",
+     "href": "/qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-500.html",
+     "image": "/sites/buffdream/249e3882-qua-8-mon-nem-cao-su-thien-nhien-gummi-classic-the-he-moi-day-5-10-15cm-4891j41x4.jpg",
+     "price": 7112000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Nệm bông ép Wonjun Pure Carbon kháng khuẩn ưu việt dày 10cm gấp 2",
+     "href": "/nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-499.html",
+     "image": "/sites/buffdream/94f2e64b-nem-bong-ep-wonjun-pure-carbon-khang-khuan-uu-viet-day-10cm-gap-2-4878j41x4.jpg",
+     "price": 4399000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "tam-bao-ve-nem-1203p.html",
+   "title": "Tấm bảo vệ nệm",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Tấm bảo vệ nệm",
+     "href": "/tam-bao-ve-nem-1203p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "thiet-bi-thong-minh-1207p.html",
+   "title": "Thiết bị thông minh",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Thiết bị thông minh",
+     "href": "/thiet-bi-thong-minh-1207p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy lọc không khí thông minh Xiaomi 4 Compact EU BHR5860EU",
+     "href": "/may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-512.html",
+     "image": "/sites/buffdream/0ccba8d5-may-loc-khong-khi-thong-minh-xiaomi-4-compact-eu-bhr5860eu-5139j41x4.jpg",
+     "price": 2239000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    }
+   ]
+  },
+  {
+   "slug": "tinh-dau-1208p.html",
+   "title": "Tinh dầu",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Tinh dầu",
+     "href": "/tinh-dau-1208p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "topper-nem-1202p.html",
+   "title": "Topper nệm",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Phụ kiện",
+     "href": "/phu-kien-1189p.html"
+    },
+    {
+     "label": "Topper nệm",
+     "href": "/topper-nem-1202p.html"
+    }
+   ],
+   "items": []
+  },
+  {
+   "slug": "vo-chan-1200p.html",
+   "title": "Vỏ chăn",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Vỏ chăn",
+     "href": "/vo-chan-1200p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Vỏ chăn Amando Wellness",
+     "href": "/vo-chan-amando-wellness-513.html",
+     "image": "/sites/buffdream/d5be3b97-vo-chan-amando-wellness-5147j41x4.jpg",
+     "price": 568400,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    }
+   ]
+  },
+  {
+   "slug": "vo-goi-1199p.html",
+   "title": "Vỏ gối",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Chăn ga",
+     "href": "/chan-ga-1188p.html"
+    },
+    {
+     "label": "Vỏ gối",
+     "href": "/vo-goi-1199p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Vỏ gối tencel cao cấp Goodnight Airsilk",
+     "href": "/vo-goi-tencel-cao-cap-goodnight-airsilk-508.html",
+     "image": "/sites/buffdream/5cc290b8-vo-goi-tencel-cao-cap-goodnight-airsilk-5084j41x4.jpg",
+     "price": 120000,
+     "oldPrice": null,
+     "badge": "-39%",
+     "badgeType": "discount"
+    }
+   ]
+  }
+ ]
+}
