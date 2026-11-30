@@ -1,0 +1,220 @@
+{
+ "name": "BuffDream",
+ "logo": "/sites/buffdream/0c3c2555-logo-4836j41.png",
+ "favicon": "/sites/buffdream/0c3c2555-logo-4836j41.png",
+ "menu": [
+  {
+   "label": "Giới thiệu",
+   "href": "/gioi-thieu-1183c.html",
+   "children": []
+  },
+  {
+   "label": "Nệm",
+   "href": "/nem-1187p.html",
+   "children": [
+    {
+     "label": "Nệm bông ép",
+     "href": "/nem-bong-ep-1191p.html",
+     "children": []
+    },
+    {
+     "label": "Nệm cao su non",
+     "href": "/nem-cao-su-non-1192p.html",
+     "children": []
+    },
+    {
+     "label": "Nệm foam",
+     "href": "/nem-foam-1193p.html",
+     "children": []
+    },
+    {
+     "label": "Nệm lò xo",
+     "href": "/nem-lo-xo-1194p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Chăn ga",
+   "href": "/chan-ga-1188p.html",
+   "children": [
+    {
+     "label": "Bộ ga chun",
+     "href": "/bo-ga-chun-1195p.html",
+     "children": []
+    },
+    {
+     "label": "Bộ chăn ga chun",
+     "href": "/bo-chan-ga-chun-1196p.html",
+     "children": []
+    },
+    {
+     "label": "Chăn mền",
+     "href": "/chan-men-1197p.html",
+     "children": []
+    },
+    {
+     "label": "Ga giường",
+     "href": "/ga-giuong-1198p.html",
+     "children": []
+    },
+    {
+     "label": "Vỏ gối",
+     "href": "/vo-goi-1199p.html",
+     "children": []
+    },
+    {
+     "label": "Vỏ chăn",
+     "href": "/vo-chan-1200p.html",
+     "children": []
+    },
+    {
+     "label": "Bộ ga phủ",
+     "href": "/bo-ga-phu-1201p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Phụ kiện",
+   "href": "/phu-kien-1189p.html",
+   "children": [
+    {
+     "label": "Topper nệm",
+     "href": "/topper-nem-1202p.html",
+     "children": []
+    },
+    {
+     "label": "Tấm bảo vệ nệm",
+     "href": "/tam-bao-ve-nem-1203p.html",
+     "children": []
+    },
+    {
+     "label": "Chườm thảo dược",
+     "href": "/chuom-thao-duoc-1204p.html",
+     "children": []
+    },
+    {
+     "label": "Chiếu điều hòa",
+     "href": "/chieu-dieu-hoa-1205p.html",
+     "children": []
+    },
+    {
+     "label": "Bảo vệ gối",
+     "href": "/bao-ve-goi-1206p.html",
+     "children": []
+    },
+    {
+     "label": "Thiết bị thông minh",
+     "href": "/thiet-bi-thong-minh-1207p.html",
+     "children": []
+    },
+    {
+     "label": "Tinh dầu",
+     "href": "/tinh-dau-1208p.html",
+     "children": []
+    },
+    {
+     "label": "Máy xông tinh dầu",
+     "href": "/may-xong-tinh-dau-1209p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Nội thất",
+   "href": "/noi-that-1190p.html",
+   "children": [
+    {
+     "label": "Giường",
+     "href": "/giuong-1210p.html",
+     "children": []
+    },
+    {
+     "label": "Ghế masage",
+     "href": "/ghe-masage-1211p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Tin tức",
+   "href": "/tin-tuc.html",
+   "children": []
+  },
+  {
+   "label": "Liên hệ",
+   "href": "/lien-he.html",
+   "children": []
+  }
+ ],
+ "contact": {
+  "phone": "0909900141",
+  "phoneDisplay": "0909.900.141",
+  "email": "nad.duyna@gmail.com",
+  "zalo": "https://zalo.me/0909900141",
+  "address": "3A Ấp 55, Xã Xuân Thới Sơn, TP.HCM",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=3A+Ấp+55,+Xã+Xuân+Thới+Sơn,+TP.HCM",
+  "mapEmbed": "https://maps.google.com/maps?q=3A+Ấp+55,+Xã+Xuân+Thới+Sơn,+TP.HCM&output=embed",
+  "facebook": "",
+  "messenger": ""
+ },
+ "hours": [
+  "Thứ 2 - Thứ 7: 8:00 - 17:30",
+  "Chủ nhật: 8:00 - 12:00"
+ ],
+ "footer": {
+  "about": "",
+  "columns": [
+   {
+    "title": "Về chúng tôi",
+    "links": [
+     {
+      "label": "Giới thiệu",
+      "href": "/gioi-thieu-1183c.html"
+     },
+     {
+      "label": "Liên hệ",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Điều khoản sử dụng",
+      "href": "#"
+     },
+     {
+      "label": "Chính sách bảo mật",
+      "href": "#"
+     }
+    ]
+   },
+   {
+    "title": "Hỗ trợ",
+    "links": [
+     {
+      "label": "Hướng dẫn mua hàng",
+      "href": "#"
+     },
+     {
+      "label": "Hướng dẫn thanh toán",
+      "href": "#"
+     },
+     {
+      "label": "Hướng dẫn giao hàng",
+      "href": "#"
+     },
+     {
+      "label": "Hướng dẫn đổi trả",
+      "href": "#"
+     }
+    ]
+   }
+  ],
+  "badge": "/sites/buffdream/ba90cc62-logo-da-thong-bao-bo-cong-thuong-18j1.png"
+ },
+ "searchSuggestions": [
+  "Nệm",
+  "Chăn ga",
+  "Phụ kiện",
+  "Nội thất"
+ ]
+}
